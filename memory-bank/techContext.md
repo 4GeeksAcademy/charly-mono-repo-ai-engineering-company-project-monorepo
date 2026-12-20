@@ -18,8 +18,9 @@
 ### Datos e IA
 
 - **Librerías de datos:** Pandas, NumPy
-- **Agentes:** Framework de agentes (LangChain / LangGraph o similar) en `./agents/`
-- **Skills:** Capacidades reutilizables para agentes en `./.agents/skills/`
+- **Agentes de producto:** Framework de agentes (LangChain / LangGraph o similar) en `./agents/`
+- **Skills de agentes de producto:** Capacidades reutilizables para los agentes que construye TrackFlow en `./skills/`
+- **Skills del agente de código:** Capacidades reutilizables para la herramienta de desarrollo (GitHub Copilot, Cursor, etc.) en `./.agents/skills/`
 - **RAG:** Base de conocimiento semántica indexada (vector store)
 - **ML:** Modelos para clasificación de estado de productos en devoluciones
 

@@ -78,19 +78,19 @@ El agente **debe seguir estos 4 pasos en orden** antes de realizar cualquier com
 
 ### Estructura de aplicación (no crear árboles paralelos)
 
-| Lo que se construye                 | Va en               |
-| ----------------------------------- | ------------------- |
-| Sitio web público                   | `./uis/website/`    |
-| App interna / backoffice            | `./uis/backoffice/` |
-| APIs y servicios backend            | `./services/`       |
-| Agentes de producto                 | `./agents/`         |
-| Capacidades reutilizables de agente | `./skills/`         |
-| Skills para el agente de código     | `./.agents/skills/` |
-| Reglas para el agente de código     | `./.agents/rules/`  |
-| Datos, pipelines, datasets          | `./data/`           |
-| Paquetes compartidos                | `./packages/`       |
-| Infraestructura y deploy            | `./infra/`          |
-| Automatización / n8n                | `./workflows/`      |
+| Lo que se construye                           | Va en                   |
+| --------------------------------------------- | ----------------------- |
+| Sitio web público                             | `./uis/website/`        |
+| App interna / backoffice                      | `./uis/backoffice/`     |
+| APIs y servicios backend                      | `./services/`           |
+| Agentes de producto                           | `./agents/`             |
+| Capacidades reutilizables de agentes de prod. | `./skills/`             |
+| Skills para el agente de código               | `./.agents/skills/`     |
+| Reglas para el agente de código               | `./.agents/rules/`      |
+| Datos, pipelines, datasets                    | `./data/`               |
+| Paquetes compartidos                          | `./packages/`           |
+| Infraestructura y deploy                      | `./infra/`              |
+| Automatización / n8n                          | `./workflows/`          |
 
 ### Skills de agente (`.agents/skills/`)
 
