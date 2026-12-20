@@ -54,8 +54,20 @@
 
 ## Carpetas de Aplicación
 
-| Carpeta            | Contenido                  | Tecnología esperada  |
-| ------------------ | -------------------------- | -------------------- |
-| `./uis/website`    | Sitio público corporativo  | React/Next.js        |
-| `./uis/backoffice` | App interna de operaciones | React/Next.js        |
-| `./services/`      | API FastAPI centralizada   | FastAPI + PostgreSQL |
+| Carpeta            | Contenido                                                  | Tecnología esperada  |
+| ------------------ | ---------------------------------------------------------- | -------------------- |
+| `./uis/website`    | Sitio público corporativo                                  | React/Next.js        |
+| `./uis/backoffice` | App interna de operaciones                                 | React/Next.js        |
+| `./services/`      | API FastAPI centralizada                                   | FastAPI + PostgreSQL |
+| `./agents/`        | Agentes de IA de producto                                  | LangChain/LangGraph  |
+| `./skills/`        | Capacidades reutilizables para agentes de producto         | Python / prompts     |
+| `./mcps/`          | Servidores MCP para conectar IA con sistemas               | Python / TypeScript  |
+| `./data/`          | Datos crudos, pipelines ETL, datasets procesados y eval    | Python / SQL         |
+| `./packages/`      | Librerías compartidas (tipos, SDKs, componentes)           | TypeScript / Python  |
+| `./shared/`        | Recursos compartidos no-código (esquemas, assets)          | JSON / YAML / assets |
+| `./workflows/`     | Automatización y orquestación (n8n)                        | n8n / JSON           |
+| `./scripts/`       | Scripts auxiliares (setup, seed, lint, migraciones)        | Python / bash        |
+| `./internal/`      | Herramientas internas para desarrolladores (CLIs, tests)   | Python / TypeScript  |
+| `./infra/`         | Infraestructura (Docker, K8s, Terraform, CI/CD)            | Dockerfile / HCL     |
+| `./docs/`          | Documentación transversal (ADR, diagramas, convenciones)   | Markdown / diagrams  |
+| `./.agents/`       | Configuración del agente de código (reglas + skills)       | Markdown             |

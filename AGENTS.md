@@ -39,7 +39,7 @@ El agente **debe seguir estos 4 pasos en orden** antes de realizar cualquier com
 
 - Implementar los cambios siguiendo las convenciones del repositorio.
 - Verificar que el código se ubica en la carpeta correcta según la tabla de capas del README.md raíz y los README de cada carpeta.
-- **No crear carpetas de aplicación paralelas**: el código de producto va en `uis/`, `services/`, `agents/`, `skills/`, `data/`, `packages/`, `scripts/`, `workflows/`, `mcps/` según corresponda. No inventar árboles alternativos.
+- **No crear carpetas de aplicación paralelas**: el código de producto va según la tabla de estructura del repositorio (sección 4). No inventar árboles alternativos.
 - Si la implementación requiere cambios en el banco de memoria (nuevas decisiones de arquitectura, restricciones, cambios de alcance), actualizar los archivos relevantes en `memory-bank/`.
 
 ### Paso 4: Entrega (Pull Request)
@@ -63,6 +63,7 @@ El agente **debe seguir estos 4 pasos en orden** antes de realizar cualquier com
 | `.agents/skills/`                            | Las skills se actualizan cuando se identifican nuevas tareas recurrentes o cambian las existentes.                                                             |
 | `docker-compose.yml` (raíz)                  | Orquestación global del stack. No modificar sin entender el impacto en todos los servicios.                                                                    |
 | `package.json` / `package-lock.json` en raíz | Dependencias globales del monorepo. No modificar sin justificación.                                                                                            |
+| `docs/`                                      | Documentación transversal (ADR, diagramas, convenciones). No modificar decisiones documentadas sin consultar al equipo.                                        |
 
 **Regla general**: si un archivo contiene documentación de contexto, reglas o configuración global, preguntar antes de modificarlo.
 
@@ -87,10 +88,15 @@ El agente **debe seguir estos 4 pasos en orden** antes de realizar cualquier com
 | Capacidades reutilizables de agentes de prod. | `./skills/`             |
 | Skills para el agente de código               | `./.agents/skills/`     |
 | Reglas para el agente de código               | `./.agents/rules/`      |
-| Datos, pipelines, datasets                    | `./data/`               |
-| Paquetes compartidos                          | `./packages/`           |
-| Infraestructura y deploy                      | `./infra/`              |
-| Automatización / n8n                          | `./workflows/`          |
+| Datos crudos, pipelines, datasets, eval       | `./data/`               |
+| Paquetes compartidos (SDKs, tipos, librerías) | `./packages/`           |
+| Recursos sueltos compartidos (esquemas, docs) | `./shared/`             |
+| Infraestructura y deploy (Docker, K8s, CI)    | `./infra/`              |
+| Servidores MCP para agentes                   | `./mcps/`               |
+| Automatización / orquestación (n8n)           | `./workflows/`          |
+| Scripts auxiliares (setup, seed, lint)        | `./scripts/`            |
+| Herramientas internas para desarrolladores    | `./internal/`           |
+| Documentación transversal (ADR, diagramas)    | `./docs/`               |
 
 ### Skills de agente (`.agents/skills/`)
 

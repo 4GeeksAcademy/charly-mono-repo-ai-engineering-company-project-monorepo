@@ -37,3 +37,4 @@
 | 2026-12-20 | API FastAPI centralizada en `services/`  | Evitar microservicios prematuros; un solo API con routers por dominio |
 | 2026-12-20 | Banco de memoria en `memory-bank/`       | Contexto persistente para el agente; se actualiza con cada hito       |
 | 2026-12-20 | `.agents/` separado de `agents/` y `skills/` | Configuración del agente de código ≠ código de producto; `.agents/skills/` = skills del agente de desarrollo, `skills/` = capacidades de agentes de producto |
+| 2026-12-20 | Tabla completa de 15 carpetas del monorepo | Se documentaron todas las carpetas (uis/, services/, agents/, skills/, mcps/, data/, packages/, shared/, workflows/, scripts/, internal/, infra/, docs/, .agents/) en AGENTS.md, layer-placement.md, projectbrief.md y techContext.md |
